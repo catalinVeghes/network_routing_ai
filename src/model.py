@@ -1,4 +1,4 @@
-"""Iterative path–middlebox message-passing GNN (v2)."""
+"""Iterative path-middlebox message-passing GNN (v2)."""
 import torch
 from torch import nn
 from .data import PATH_DIM, BOX_DIM
